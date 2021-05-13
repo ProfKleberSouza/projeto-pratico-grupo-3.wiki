@@ -1,4 +1,4 @@
-### git flow init -> \instalar git flow 
+### git flow init -> \\instalar git flow 
 ### git flow feature start nomeBranch -> Criar feature: 
 
 ### git fetch -> rastreia as novas branches e códigos implementados no repositório que não estão atualizadas localmente
